@@ -1,0 +1,6 @@
+{
+  "name": "Car Rental and Admin Portal",
+  "description": "A comprehensive car rental website featuring real-time booking, payment checkout simulation, and an admin panel for managing fleet updates, user profiles, and rental reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
